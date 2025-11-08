@@ -1,9 +1,1 @@
-instance/
-__pycache__/
-*.db
-*.sqlite
-*.sqlite3
 .env
-*.pyc
-.vscode/
-.tesseract_cache/
